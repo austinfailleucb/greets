@@ -1,0 +1,9 @@
+Package: greetr
+Type: Package
+Title: Greets People
+Version: 1.0
+Date: 2025-11-12
+Author: Austin Faille
+Maintainer: Austin Faille <austinfaille@berkeley.edu>
+Description: Greets people with a big exclamation point!
+License: MIT
